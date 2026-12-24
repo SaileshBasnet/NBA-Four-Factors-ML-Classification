@@ -63,8 +63,6 @@ NBA-Four-Factors-ML-Classification/
 │   └── confusion_matrix_2.png
 ├── notebooks/
 │   └── nba_four_factors_analysis.ipynb
-└── reports/
-    └── project_report.html
 ```
 ## Limitations
 
